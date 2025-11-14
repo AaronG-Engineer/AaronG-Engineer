@@ -2,20 +2,8 @@
 
 🚀 Cloud Engineer | AWS | Infrastructure | Automation
 
-With a background in Cloud Computing, Cybersecurity, and IT Management, I design cloud-native environments that are automated, scalable, and cost-efficient. I'm passionate about infrastructure design, cloud networking, and building systems that work as reliably in production as they do on paper.
+Infrastructure engineer with 13+ years of enterprise experience building secure, scalable cloud solutions. Specializing in serverless architecture, Infrastructure-as-Code (Terraform), and high-availability systems for regulated environments.
 
-## 📜 Currently Studying  
-**AWS Certified Solutions Architect - Associate**  
-
-## 🔹 Ongoing AWS Projects  
-• Deploying and documenting AWS projects to showcase real-world skills (check out my teardown repo!)  
-• Exploring containerized AI tools and automating deployments in my home lab  
-• Refining my skills in Terraform, Docker, CI/CD, and AWS Lambda workflows
-
-**I hold:**
-- 🛡️ Associate's Degree in Cybersecurity
-- ☁️ Bachelor's Degree in Cloud Computing
-- 🎓 Master's Degree in IT Management
 
 My passion lies in Cloud Engineering, Cloud Networking, and infrastructure design. 
 
@@ -24,11 +12,37 @@ My passion lies in Cloud Engineering, Cloud Networking, and infrastructure desig
 <p>&nbsp;&nbsp;&nbsp;&nbsp;Currently, I'm sharpening my expertise in cloud architecture, Infrastructure as Code, and distributed systems building, hands-on projects that showcase my ability to plan, deploy, and document robust cloud solutions.</p>
 
 
-## 🛠 Tech Stack  
-- 💻 **Cloud:** AWS, Azure, GCP, OCI
-- 📦 **Infrastructure:** Docker, Learning Kubernetes  
-- 🔐 **Security:** IAM, Network Security  
-- ⚙️ **Automation:** Learning CI/CD (GitHub Actions, Terraform)
+🛠️ Tech Stack
+- **Cloud:** AWS, Azure, Oracle Cloud, GCP
+- **Infrastructure:** Terraform, Docker, Kubernetes, GitHub Actions
+- **Programming:** Python, PowerShell, Bash
+- **Security:** Federal Security Clearance | IAM | Compliance (PCI DSS, SOX)
+
+
+## 🎓 Certifications
+- AWS Certified SysOps Administrator – Associate
+- Microsoft Azure Administrator Associate
+- Oracle Cloud Infrastructure Certified Foundations Associate
+- CompTIA Cloud+ | Network+ | Security+ | A+
+- CAPM (Project Management Institute)
+
+## 🚀 Featured Projects
+Building production-ready cloud solutions that demonstrate real-world infrastructure engineering:
+
+**CloudReceipts** – Serverless expense processing pipeline using AWS Lambda, Textract, DynamoDB, reducing manual data entry by 85%
+
+**JenkinsLab** – CI/CD pipeline on Kubernetes with automated builds and deployments
+
+**Doctainer-Lab** – Multi-host Docker orchestration with centralized management
+
+
+
+## 📫 Connect
+- LinkedIn: [linkedin.com/in/aaronglunt](https://linkedin.com/in/aaronglunt)
+- Email: aaron.glunt@gmail.com
+- Location: Kansas City, MO
+
+Currently seeking cloud engineering opportunities in federal contracting and regulated industries.
 
   
 <h2>🚀 Languages and Tools I Use</h2>
