@@ -2,8 +2,7 @@
 
 🚀 Cloud Engineer | AWS | Infrastructure | Automation
 
-Infrastructure engineer with 13+ years of enterprise experience building secure, scalable cloud solutions. Specializing in serverless architecture, Infrastructure-as-Code (Terraform), and high-availability systems for regulated environments.
-
+Infrastructure engineer with 13+ years of enterprise experience building secure, scalable cloud solutions. Hands-on Terraform labs and projects, serverless architecture, and high-availability systems for regulated environments.
 
 My passion lies in Cloud Engineering, Cloud Networking, and infrastructure design. 
 
@@ -16,7 +15,7 @@ My passion lies in Cloud Engineering, Cloud Networking, and infrastructure desig
 - **Cloud:** AWS, Azure, Oracle Cloud, GCP
 - **Infrastructure:** Terraform, Docker, Kubernetes, GitHub Actions
 - **Programming:** Python, PowerShell, Bash
-- **Security:** Federal Security Clearance | IAM | Compliance (PCI DSS, SOX)
+- **Security:** Current Public Trust | DoD and VA federal environments, CAC holder | IAM | Compliance (PCI DSS, SOX)
 
 
 ## 🎓 Certifications
